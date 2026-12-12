@@ -1,0 +1,1136 @@
+[
+  {
+    "format": 1,
+    "id": "forest",
+    "world": 1,
+    "version": 1,
+    "nameVi": "Lối mòn ven suối",
+    "nameEn": "Creek trail",
+    "rows": 4,
+    "cols": 7,
+    "tiles": [
+      "S...T.X",
+      "...#...",
+      "..*....",
+      ".....*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1
+    },
+    "optional": {
+      "HP": 3
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 5,
+    "reward": "campaign-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "fern",
+    "world": 1,
+    "version": 1,
+    "nameVi": "Bậc thềm dương xỉ",
+    "nameEn": "Fern steps",
+    "rows": 5,
+    "cols": 6,
+    "tiles": [
+      "...T.X",
+      ".##...",
+      "S...#.",
+      "....*.",
+      "*....."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1
+    },
+    "optional": {
+      "MOVES": 11
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 5,
+    "reward": "campaign-fern-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "clearing",
+    "world": 1,
+    "version": 1,
+    "nameVi": "Khoảng rừng đôi",
+    "nameEn": "Twin clearings",
+    "rows": 5,
+    "cols": 7,
+    "tiles": [
+      "T....#X",
+      ".#.#...",
+      ".S...#.",
+      "...#..T",
+      ".*...*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1
+    },
+    "optional": {
+      "TREASURE": 2
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 17
+    },
+    "treasureValue": 5,
+    "reward": "campaign-clearing-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "footbridge",
+    "world": 1,
+    "version": 1,
+    "nameVi": "Cầu gỗ qua khe",
+    "nameEn": "Ravine footbridge",
+    "rows": 5,
+    "cols": 8,
+    "tiles": [
+      "S..#..T.",
+      "...#.#..",
+      ".#.....X",
+      "T..#.#..",
+      "*..#..*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1
+    },
+    "optional": {
+      "TREASURE": 2
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 17
+    },
+    "treasureValue": 5,
+    "reward": "campaign-footbridge-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "grove",
+    "world": 1,
+    "version": 1,
+    "nameVi": "Vòng cây cổ thụ",
+    "nameEn": "Old growth ring",
+    "rows": 5,
+    "cols": 8,
+    "tiles": [
+      "..T....X",
+      ".####.#.",
+      "S.....#.",
+      "..#.#..T",
+      ".*....*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2
+    },
+    "optional": {
+      "MOVES": 21
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 5,
+    "reward": "campaign-grove-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "watershed",
+    "world": 1,
+    "version": 1,
+    "nameVi": "Ngã ba nguồn nước",
+    "nameEn": "Headwater fork",
+    "rows": 6,
+    "cols": 9,
+    "tiles": [
+      "T..#....X",
+      ".#.#.##..",
+      "...S....T",
+      ".#..##.#.",
+      ".*..T..*.",
+      "...*....."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 24
+    },
+    "treasureValue": 5,
+    "reward": "campaign-watershed-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "quarry",
+    "world": 2,
+    "version": 1,
+    "nameVi": "Đường hầm thạch anh",
+    "nameEn": "Quartz tunnel",
+    "rows": 5,
+    "cols": 8,
+    "tiles": [
+      "S...#..X",
+      ".##.#.#.",
+      "K#..D.T.",
+      "###.##.#",
+      "*...*..#"
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "KEY": 1,
+      "DOOR": 1,
+      "TREASURE": 1
+    },
+    "optional": {
+      "HP": 3
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 10,
+    "reward": "campaign-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "switchback",
+    "world": 2,
+    "version": 1,
+    "nameVi": "Dốc ray gấp khúc",
+    "nameEn": "Switchback rails",
+    "rows": 5,
+    "cols": 9,
+    "tiles": [
+      "S...#...X",
+      ".##.#.#..",
+      "..K.D.#T.",
+      "#.#.#...#",
+      ".*..#.*.."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "MOVES": 19
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 10,
+    "reward": "campaign-switchback-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "sidings",
+    "world": 2,
+    "version": 1,
+    "nameVi": "Ga tránh tàu",
+    "nameEn": "Passing siding",
+    "rows": 5,
+    "cols": 9,
+    "tiles": [
+      "T...#...X",
+      ".##.D.#..",
+      "K...#.#T.",
+      ".##...#..",
+      "S..*...*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "TREASURE": 2
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 21
+    },
+    "treasureValue": 10,
+    "reward": "campaign-sidings-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "lift",
+    "world": 2,
+    "version": 1,
+    "nameVi": "Giếng thang máy",
+    "nameEn": "Lift shaft",
+    "rows": 5,
+    "cols": 9,
+    "tiles": [
+      "..K#T...X",
+      ".#.#.##.#",
+      "..S.D...#",
+      "*#.##.#T.",
+      "...*....*"
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "TREASURE": 2
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 21
+    },
+    "treasureValue": 10,
+    "reward": "campaign-lift-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "pumps",
+    "world": 2,
+    "version": 1,
+    "nameVi": "Hai trạm bơm",
+    "nameEn": "Twin pump rooms",
+    "rows": 5,
+    "cols": 9,
+    "tiles": [
+      "K..#T.#.X",
+      ".#.D..#..",
+      "S..##.D.T",
+      ".#....#..",
+      "..K.*..*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "TREASURE": 2
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 25
+    },
+    "treasureValue": 10,
+    "reward": "campaign-pumps-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "ore",
+    "world": 2,
+    "version": 1,
+    "nameVi": "Kho quặng ba tầng",
+    "nameEn": "Ore terraces",
+    "rows": 6,
+    "cols": 10,
+    "tiles": [
+      "S..#..K..X",
+      ".#.#.###..",
+      ".K.D...D.T",
+      "##.##.#.##",
+      "T....*...*",
+      "...*...*.."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "MOVES": 37
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 10,
+    "reward": "campaign-ore-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "desert",
+    "world": 3,
+    "version": 1,
+    "nameVi": "Hai cổng cát",
+    "nameEn": "Twin sand gates",
+    "rows": 3,
+    "cols": 11,
+    "tiles": [
+      "SK.D..K.DTX",
+      ".##.##..##.",
+      "..*.T..*..."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 18,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "KEY": 2,
+      "DOOR": 2,
+      "TREASURE": 2
+    },
+    "optional": {
+      "MOVES": 15
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 15,
+    "reward": "campaign-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "cistern",
+    "world": 3,
+    "version": 1,
+    "nameVi": "Bể nước cổ",
+    "nameEn": "Ancient cistern",
+    "rows": 5,
+    "cols": 8,
+    "tiles": [
+      "S..T#..X",
+      ".##.#.#.",
+      ".K..D.T.",
+      "#..##...",
+      "..*...*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 27,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "MOVES": 21
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 17
+    },
+    "treasureValue": 15,
+    "reward": "campaign-cistern-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "obelisk",
+    "world": 3,
+    "version": 1,
+    "nameVi": "Bóng tháp đá",
+    "nameEn": "Obelisk shadow",
+    "rows": 6,
+    "cols": 8,
+    "tiles": [
+      "T..#X..T",
+      ".#.#.##.",
+      "...D...K",
+      ".##.##..",
+      "S.K.D.*.",
+      ".*.....*"
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 60,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "MOVES": 46
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 40
+    },
+    "treasureValue": 15,
+    "reward": "campaign-obelisk-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "caravan",
+    "world": 3,
+    "version": 1,
+    "nameVi": "Trạm lữ hành",
+    "nameEn": "Caravan halt",
+    "rows": 6,
+    "cols": 9,
+    "tiles": [
+      "K...#..TX",
+      ".##.#.#.#",
+      "T..S.D...",
+      ".#.###.#.",
+      "..K.D..T.",
+      ".*..*...*"
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 41,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 29
+    },
+    "treasureValue": 15,
+    "reward": "campaign-caravan-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "mirage",
+    "world": 3,
+    "version": 1,
+    "nameVi": "Hành lang ảo ảnh",
+    "nameEn": "Mirage arcade",
+    "rows": 6,
+    "cols": 10,
+    "tiles": [
+      "..T..#..X.",
+      ".###.#.#..",
+      "K....D.#T.",
+      ".#.##..#..",
+      ".D..S..K..",
+      "..*..#..*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 53,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "MOVES": 41
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 35
+    },
+    "treasureValue": 15,
+    "reward": "campaign-mirage-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "sundial",
+    "world": 3,
+    "version": 1,
+    "nameVi": "Sân đồng hồ mặt trời",
+    "nameEn": "Sundial court",
+    "rows": 7,
+    "cols": 10,
+    "tiles": [
+      "K.T.#...KX",
+      ".##.D.##.#",
+      "..K.#.T..D",
+      ".#..##.#..",
+      "S..D....T.",
+      "#.*..#.*.#",
+      "..*...*..."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 55,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 3,
+      "DOOR": 3
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 41
+    },
+    "treasureValue": 15,
+    "reward": "campaign-sundial-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "ice",
+    "world": 4,
+    "version": 1,
+    "nameVi": "Đèo sương trắng",
+    "nameEn": "White mist pass",
+    "rows": 5,
+    "cols": 7,
+    "tiles": [
+      "S..#..X",
+      ".#.#.#.",
+      "...T...",
+      "*#..#..",
+      "...*..."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 2,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1
+    },
+    "optional": {
+      "HP": 3
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 20,
+    "reward": "campaign-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "floe",
+    "world": 4,
+    "version": 1,
+    "nameVi": "Bến băng trôi",
+    "nameEn": "Drift ice landing",
+    "rows": 5,
+    "cols": 8,
+    "tiles": [
+      "...T#..X",
+      ".##.#.#.",
+      "S...#...",
+      ".#....T.",
+      ".*.#..*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 3,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2
+    },
+    "optional": {
+      "MOVES": 21
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 17
+    },
+    "treasureValue": 20,
+    "reward": "campaign-floe-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "beacon",
+    "world": 4,
+    "version": 1,
+    "nameVi": "Đèn hiệu phương bắc",
+    "nameEn": "Northern beacon",
+    "rows": 6,
+    "cols": 8,
+    "tiles": [
+      "T..#...X",
+      ".#.#.#..",
+      "...S.#.T",
+      ".#...#..",
+      ".*.#..*.",
+      "*....*.."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 3,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2
+    },
+    "optional": {
+      "MOVES": 27
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 23
+    },
+    "treasureValue": 20,
+    "reward": "campaign-beacon-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "fissure",
+    "world": 4,
+    "version": 1,
+    "nameVi": "Khe nứt xanh",
+    "nameEn": "Blue fissure",
+    "rows": 6,
+    "cols": 9,
+    "tiles": [
+      "S..#..K..",
+      ".#...###.",
+      "T#.#.D..X",
+      ".#.#.#*#.",
+      "...T...*.",
+      ".*..*..*."
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 2,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "MOVES": 30
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 25
+    },
+    "treasureValue": 20,
+    "reward": "campaign-fissure-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "aurora",
+    "world": 4,
+    "version": 1,
+    "nameVi": "Hồ cực quang",
+    "nameEn": "Aurora lake",
+    "rows": 6,
+    "cols": 9,
+    "tiles": [
+      "K..#T..#X",
+      ".#.#.#.#.",
+      "...S.D..T",
+      ".###.#.#.",
+      "T..*....*",
+      ".*...*..*"
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 2,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 29
+    },
+    "treasureValue": 20,
+    "reward": "campaign-aurora-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "glacier",
+    "world": 4,
+    "version": 1,
+    "nameVi": "Đường sống băng",
+    "nameEn": "Glacier ridge",
+    "rows": 7,
+    "cols": 10,
+    "tiles": [
+      "T..#..K..X",
+      ".#.#.###..",
+      "K*.D...D.T",
+      ".##.#.#.#.",
+      "...S..#..*",
+      ".*.#.T.*..",
+      "*..*..*..*"
+    ],
+    "hp": 3,
+    "damage": 1,
+    "moves": 0,
+    "seconds": 0,
+    "radius": 2,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 37
+    },
+    "treasureValue": 20,
+    "reward": "campaign-glacier-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "lava",
+    "world": 5,
+    "version": 1,
+    "nameVi": "Hầm tro đỏ",
+    "nameEn": "Ember vault",
+    "rows": 6,
+    "cols": 9,
+    "tiles": [
+      "S..#.*..X",
+      ".*.#.##D.",
+      "..K.....T",
+      "#..#..*#.",
+      "T.*..*...",
+      "..*#.*#*."
+    ],
+    "hp": 3,
+    "damage": 2,
+    "moves": 38,
+    "seconds": 180,
+    "radius": 3,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 1,
+      "KEY": 1,
+      "DOOR": 1
+    },
+    "optional": {
+      "TREASURE": 2,
+      "HP": 3
+    },
+    "stars": {
+      "HP": 3
+    },
+    "treasureValue": 25,
+    "reward": "campaign-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "kiln",
+    "world": 5,
+    "version": 1,
+    "nameVi": "Lò nung bỏ hoang",
+    "nameEn": "Abandoned kiln",
+    "rows": 6,
+    "cols": 10,
+    "tiles": [
+      "S..#K**..X",
+      ".#.#..#D#.",
+      "K..D...T*.",
+      "##.#**.#.*",
+      "T..*..*...",
+      "*..*.*..*."
+    ],
+    "hp": 3,
+    "damage": 2,
+    "moves": 44,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "MOVES": 34
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 29
+    },
+    "treasureValue": 25,
+    "reward": "campaign-kiln-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "slag",
+    "world": 5,
+    "version": 1,
+    "nameVi": "Kênh xỉ nóng",
+    "nameEn": "Slag canal",
+    "rows": 6,
+    "cols": 10,
+    "tiles": [
+      "K..#T...X.",
+      ".#.#.##*#.",
+      "S..D.#K.DT",
+      ".##..#.#..",
+      "..T.*...*.",
+      "*..*..*..*"
+    ],
+    "hp": 3,
+    "damage": 2,
+    "moves": 77,
+    "seconds": 0,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 51
+    },
+    "treasureValue": 25,
+    "reward": "campaign-slag-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "forge",
+    "world": 5,
+    "version": 1,
+    "nameVi": "Xưởng đúc ngầm",
+    "nameEn": "Buried foundry",
+    "rows": 7,
+    "cols": 11,
+    "tiles": [
+      "T..#K*.#..X",
+      ".#.#...#.#.",
+      ".D...#.D.T.",
+      "##*#.##.#.#",
+      "K..S..*.*T.",
+      ".*.#.*.*..*",
+      "*..*..*..*."
+    ],
+    "hp": 3,
+    "damage": 2,
+    "moves": 55,
+    "seconds": 180,
+    "radius": 0,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 2,
+      "DOOR": 2
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 43
+    },
+    "treasureValue": 25,
+    "reward": "campaign-forge-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "bastion",
+    "world": 5,
+    "version": 1,
+    "nameVi": "Pháo đài ba cổng",
+    "nameEn": "Three gate bastion",
+    "rows": 7,
+    "cols": 10,
+    "tiles": [
+      "K.T#..K..X",
+      ".#.D.###.#",
+      "S..#T..D.T",
+      "##.#.#.#*#",
+      "K..D....*.",
+      ".*.#.*.#.*",
+      "..*..*..**"
+    ],
+    "hp": 3,
+    "damage": 2,
+    "moves": 55,
+    "seconds": 180,
+    "radius": 3,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 2,
+      "KEY": 3,
+      "DOOR": 3
+    },
+    "optional": {
+      "TREASURE": 3
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 38
+    },
+    "treasureValue": 25,
+    "reward": "campaign-bastion-v1",
+    "author": "Minefield Adventure"
+  },
+  {
+    "format": 1,
+    "id": "caldera",
+    "world": 5,
+    "version": 1,
+    "nameVi": "Tâm thành dung nham",
+    "nameEn": "Heart of the caldera",
+    "rows": 9,
+    "cols": 12,
+    "tiles": [
+      "T..#..K*#..X",
+      ".#.#.##.#.#.",
+      ".K.D....D.T.",
+      "##.##.#.##.#",
+      "..T..S.....K",
+      ".###.#.#.#*.",
+      "T..D...*..*.",
+      ".*..#.*.#.**",
+      "*..*..*..**."
+    ],
+    "hp": 3,
+    "damage": 2,
+    "moves": 77,
+    "seconds": 240,
+    "radius": 3,
+    "required": {
+      "EXIT": 1,
+      "TREASURE": 3,
+      "KEY": 3,
+      "DOOR": 3
+    },
+    "optional": {
+      "TREASURE": 4
+    },
+    "stars": {
+      "HP": 3,
+      "MOVES": 59
+    },
+    "treasureValue": 25,
+    "reward": "campaign-caldera-v1",
+    "author": "Minefield Adventure"
+  }
+]

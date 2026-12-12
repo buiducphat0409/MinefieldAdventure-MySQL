@@ -1,0 +1,84 @@
+# Effective privileges for the two 11A.6 release accounts. V001 checksum does not include this file.
+recovery|*.*|USAGE
+recovery|minefield\_adventure\_restore\_release\_candidate.*|LOCK TABLES
+recovery|minefield_adventure_deploy.release_v001_objects|SELECT
+recovery|minefield_adventure_deploy.release_v001_triggers|SELECT
+recovery|minefield_adventure_restore_release_candidate.achievements|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.admin_logs|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.adventure_levels|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.adventure_worlds|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.analytics_sessions|SELECT, SHOW VIEW
+recovery|minefield_adventure_restore_release_candidate.daily_challenges|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.difficulty_levels|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.game_modes|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.game_moves|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.game_sessions|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.item_usage_logs|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.items|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.missions|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.reward_claims|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.saved_games|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.schema_history|SELECT
+recovery|minefield_adventure_restore_release_candidate.shop_items|SELECT, INSERT, UPDATE
+recovery|minefield_adventure_restore_release_candidate.transactions|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.user_achievements|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.user_inventory|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.user_level_progress|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.user_missions|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.user_profiles|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.user_settings|SELECT, INSERT
+recovery|minefield_adventure_restore_release_candidate.users|SELECT, INSERT
+runtime|*.*|USAGE
+runtime|PROCEDURE minefield_adventure_deploy.register_release_player|EXECUTE
+runtime|minefield_adventure.achievements|SELECT, UPDATE
+runtime|minefield_adventure.admin_logs|SELECT, INSERT
+runtime|minefield_adventure.adventure_levels|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.adventure_worlds|SELECT, UPDATE
+runtime|minefield_adventure.analytics_sessions|SELECT, SHOW VIEW
+runtime|minefield_adventure.daily_challenges|SELECT, INSERT, UPDATE (day)
+runtime|minefield_adventure.difficulty_levels|SELECT
+runtime|minefield_adventure.game_modes|SELECT
+runtime|minefield_adventure.game_moves|SELECT, INSERT
+runtime|minefield_adventure.game_sessions|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.item_usage_logs|SELECT, INSERT
+runtime|minefield_adventure.items|SELECT, UPDATE
+runtime|minefield_adventure.missions|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.reward_claims|SELECT, INSERT
+runtime|minefield_adventure.saved_games|SELECT, INSERT, UPDATE, DELETE
+runtime|minefield_adventure.schema_history|SELECT
+runtime|minefield_adventure.shop_items|SELECT, UPDATE
+runtime|minefield_adventure.transactions|SELECT, INSERT
+runtime|minefield_adventure.user_achievements|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.user_inventory|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.user_level_progress|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.user_missions|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.user_profiles|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.user_settings|SELECT, INSERT, UPDATE
+runtime|minefield_adventure.users|SELECT, UPDATE (locked, password_hash)
+runtime|minefield_adventure_deploy.release_v001_objects|SELECT
+runtime|minefield_adventure_deploy.release_v001_triggers|SELECT
+runtime|minefield_adventure_restore_release_candidate.achievements|SELECT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.admin_logs|SELECT, INSERT
+runtime|minefield_adventure_restore_release_candidate.adventure_levels|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.adventure_worlds|SELECT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.analytics_sessions|SELECT, SHOW VIEW
+runtime|minefield_adventure_restore_release_candidate.daily_challenges|SELECT, INSERT, UPDATE (day)
+runtime|minefield_adventure_restore_release_candidate.difficulty_levels|SELECT
+runtime|minefield_adventure_restore_release_candidate.game_modes|SELECT
+runtime|minefield_adventure_restore_release_candidate.game_moves|SELECT, INSERT
+runtime|minefield_adventure_restore_release_candidate.game_sessions|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.item_usage_logs|SELECT, INSERT
+runtime|minefield_adventure_restore_release_candidate.items|SELECT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.missions|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.reward_claims|SELECT, INSERT
+runtime|minefield_adventure_restore_release_candidate.saved_games|SELECT, INSERT, UPDATE, DELETE
+runtime|minefield_adventure_restore_release_candidate.schema_history|SELECT
+runtime|minefield_adventure_restore_release_candidate.shop_items|SELECT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.transactions|SELECT, INSERT
+runtime|minefield_adventure_restore_release_candidate.user_achievements|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.user_inventory|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.user_level_progress|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.user_missions|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.user_profiles|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.user_settings|SELECT, INSERT, UPDATE
+runtime|minefield_adventure_restore_release_candidate.users|SELECT, UPDATE (locked, password_hash)
